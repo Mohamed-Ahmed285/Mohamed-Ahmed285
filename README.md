@@ -17,5 +17,3 @@ Check out what I build on my portfolio.
     <img src="https://img.shields.io/badge/LinkedIn-Connect-f97316?style=for-the-badge&labelColor=111827&logo=linkedin&logoColor=white"/>
   </a>
 </div>
-<br>
-<img src="assets/divider.svg" width="100%" alt=""/>
