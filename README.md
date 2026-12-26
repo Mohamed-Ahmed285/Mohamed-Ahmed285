@@ -17,3 +17,6 @@ Check out what I build on my portfolio.
     <img src="https://img.shields.io/badge/LinkedIn-Connect-f97316?style=for-the-badge&labelColor=111827&logo=linkedin&logoColor=white"/>
   </a>
 </div>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mohamed-Ahmed285&label=Profile%20Views&color=f97316&style=for-the-badge" alt="Profile Views"/>
+</div>
